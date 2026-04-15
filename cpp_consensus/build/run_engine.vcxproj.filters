@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\16414\Desktop\WinterH\HFE-Medical-Consensus\HFE-Medical-Consensus\cpp_consensus\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\16414\Desktop\WinterH\HFE-Medical-Consensus\HFE-Medical-Consensus\cpp_consensus\engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\16414\Desktop\WinterH\HFE-Medical-Consensus\HFE-Medical-Consensus\cpp_consensus\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BF74DB2C-37DB-3A39-A04C-3C42646AB8E6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
